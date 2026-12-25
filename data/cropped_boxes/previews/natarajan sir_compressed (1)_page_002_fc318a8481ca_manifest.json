@@ -1,0 +1,161 @@
+{
+  "original_filename": "natarajan sir_compressed (1)_page_002.png",
+  "image_sha256_prefix": "fc318a8481ca",
+  "cells": [
+    {
+      "cell_name": "Q1",
+      "ink_ratio": 0.022058823525807382,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q1_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q1_mask.png"
+    },
+    {
+      "cell_name": "Q2",
+      "ink_ratio": 0.04362745097326349,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q2_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q2_mask.png"
+    },
+    {
+      "cell_name": "Q3",
+      "ink_ratio": 0.0230158730122197,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q3_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q3_mask.png"
+    },
+    {
+      "cell_name": "Q4",
+      "ink_ratio": 0.05151515150647893,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q4_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q4_mask.png"
+    },
+    {
+      "cell_name": "Q5",
+      "ink_ratio": 0.023456790119836913,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q5_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q5_mask.png"
+    },
+    {
+      "cell_name": "Q6",
+      "ink_ratio": 0.022058823525807382,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q6_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q6_mask.png"
+    },
+    {
+      "cell_name": "Q7",
+      "ink_ratio": 0.045424836593884826,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q7_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q7_mask.png"
+    },
+    {
+      "cell_name": "Q8",
+      "ink_ratio": 0.016190476187906273,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q8_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q8_mask.png"
+    },
+    {
+      "cell_name": "Q9",
+      "ink_ratio": 0.04035947711758832,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q9_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q9_mask.png"
+    },
+    {
+      "cell_name": "Q10",
+      "ink_ratio": 0.03682539681955152,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q10_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q10_mask.png"
+    },
+    {
+      "cell_name": "Q11_Choice",
+      "ink_ratio": 0.0,
+      "status": "empty_or_low_ink",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q11_Choice_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q11_Choice_mask.png"
+    },
+    {
+      "cell_name": "Q11",
+      "ink_ratio": 0.029024698032357608,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q11_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q11_mask.png"
+    },
+    {
+      "cell_name": "Q12_Choice",
+      "ink_ratio": 0.0,
+      "status": "empty_or_low_ink",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q12_Choice_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q12_Choice_mask.png"
+    },
+    {
+      "cell_name": "Q12_i",
+      "ink_ratio": 0.0,
+      "status": "empty_or_low_ink",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q12_i_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q12_i_mask.png"
+    },
+    {
+      "cell_name": "Q12_ii",
+      "ink_ratio": 0.0,
+      "status": "empty_or_low_ink",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q12_ii_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q12_ii_mask.png"
+    },
+    {
+      "cell_name": "Q13_Choice",
+      "ink_ratio": 0.0,
+      "status": "empty_or_low_ink",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q13_Choice_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q13_Choice_mask.png"
+    },
+    {
+      "cell_name": "Q13_i",
+      "ink_ratio": 0.04939606993881448,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q13_i_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q13_i_mask.png"
+    },
+    {
+      "cell_name": "Q13_ii",
+      "ink_ratio": 0.007751937983160734,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q13_ii_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q13_ii_mask.png"
+    },
+    {
+      "cell_name": "Q14_Choice",
+      "ink_ratio": 0.0,
+      "status": "empty_or_low_ink",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q14_Choice_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q14_Choice_mask.png"
+    },
+    {
+      "cell_name": "Q14_i",
+      "ink_ratio": 0.0403453135940195,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q14_i_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q14_i_mask.png"
+    },
+    {
+      "cell_name": "Q14_ii",
+      "ink_ratio": 0.010394644113743015,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\raw\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q14_ii_raw.png",
+      "mask_path": "data\\cropped_boxes\\masks\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Q14_ii_mask.png"
+    },
+    {
+      "cell_name": "Written_Total",
+      "ink_ratio": 0.031599378881680906,
+      "status": "ink_detected",
+      "raw_path": "data\\cropped_boxes\\written_total\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Written_Total_raw.png",
+      "mask_path": "data\\cropped_boxes\\written_total\\natarajan sir_compressed (1)_page_002_fc318a8481ca_Written_Total_mask.png"
+    }
+  ],
+  "preview_path": "data\\cropped_boxes\\previews\\natarajan sir_compressed (1)_page_002_fc318a8481ca_roi.png"
+}
